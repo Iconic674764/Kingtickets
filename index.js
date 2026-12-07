@@ -3493,14 +3493,6 @@ if (interaction.customId.startsWith('wallet_admin_modal:')) {
   });
 }
 
-// -----------------------------------------------
-// REMINDER MODAL
-// -----------------------------------------------
-
-if (
-  interaction.customId ===
-  'reminder_modal'
-) {
 
         // -----------------------------------------------
         // REMINDER MODAL
@@ -3916,7 +3908,7 @@ if (
 
         }
       }
-      }
+      
 
     } catch (error) {
 
