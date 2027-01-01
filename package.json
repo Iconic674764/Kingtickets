@@ -1,0 +1,14 @@
+{
+  "name": "kingchuks-ticket-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7",
+    "mongoose": "^8.9.5",
+    "@google/genai": "^0.1.2"
+  }
+}
